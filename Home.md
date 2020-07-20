@@ -1,3 +1,3 @@
 Welcome to the azure-check wiki!
 
-Testing webhook !!
+Testing webhook in Azure function now!!
